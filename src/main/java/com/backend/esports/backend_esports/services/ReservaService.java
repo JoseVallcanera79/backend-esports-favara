@@ -43,7 +43,7 @@ public class ReservaService {
         List<Reserva> reservas = reservaRepository.findAll();
 
         DateTimeFormatter formatter =
-                DateTimeFormatter.ofPattern("dd-MM-yyyy");
+                DateTimeFormatter.ofPattern("dd-MM-yy");
 
         for (Reserva reserva : reservas) {
 
