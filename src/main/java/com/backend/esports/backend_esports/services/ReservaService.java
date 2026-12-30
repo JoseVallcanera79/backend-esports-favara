@@ -63,7 +63,7 @@ public class ReservaService {
 
                 // +90 minutos
                 LocalDateTime expiracion =
-                        fechaHoraReserva.plusMinutes(90);
+                        fechaHoraReserva.plusMinutes(2);
 
                 if (LocalDateTime.now().isAfter(expiracion)) {
 
